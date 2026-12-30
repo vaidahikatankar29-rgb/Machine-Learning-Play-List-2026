@@ -1,0 +1,52 @@
+{
+  "features": [
+    "tv_ads",
+    "radio_ads",
+    "social_media_ads",
+    "newspaper_ads"
+  ],
+  "intercept": 2.3333,
+  "coefficients": {
+    "tv_ads": 0.0466,
+    "radio_ads": 0.1746,
+    "social_media_ads": 0.0553,
+    "newspaper_ads": 0.004
+  },
+  "p_values": {
+    "tv_ads": 0.0,
+    "radio_ads": 0.0,
+    "social_media_ads": 0.0,
+    "newspaper_ads": 0.4397
+  },
+  "vif": {
+    "tv_ads": 1.01,
+    "radio_ads": 1.62,
+    "social_media_ads": 1.03,
+    "newspaper_ads": 1.58
+  },
+  "r2": 0.9191,
+  "adj_r2": 0.9098,
+  "mae": 1.0182,
+  "rmse": 1.3578,
+  "cv_r2": 0.9342,
+  "train_rows": 160,
+  "test_rows": 40,
+  "ranges": {
+    "tv_ads": [
+      12.1,
+      297.8
+    ],
+    "radio_ads": [
+      0.6,
+      49.3
+    ],
+    "social_media_ads": [
+      5.6,
+      119.9
+    ],
+    "newspaper_ads": [
+      0.0,
+      104.0
+    ]
+  }
+}
